@@ -1,0 +1,7 @@
+# personal / source material — not for publishing
+FRIEND-FORM.md
+img/photos/
+
+# misc
+node_modules/
+*.log
